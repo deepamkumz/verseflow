@@ -171,7 +171,7 @@ export interface AppSettings {
   customBgMediaUrl: string | null;
   customBgMediaType: 'image' | 'video' | null;
   customBgDim: number;
-  // Lumn-inspired Edge Ambient Lighting
+  // Ambient Screen Edge Lighting
   edgeGlowEnabled: boolean;
   edgeGlowAutoHide: boolean;
   edgeGlowLayerMode: EdgeLayerMode;

@@ -41,7 +41,7 @@ button {
   cursor: pointer;
 }
 
-/* ======================== VERCI-INSPIRED WINDOW SHELL ======================== */
+/* ======================== STUDIO WINDOW SHELL ======================== */
 .vf-window-shell {
   display: flex;
   flex-direction: column;
@@ -2127,7 +2127,7 @@ button {
   }
 }
 
-/* ======================== LUMN EDGE LIGHT & CUSTOM BACKGROUNDS ======================== */
+/* ======================== AMBIENT EDGE LIGHT & CUSTOM BACKGROUNDS ======================== */
 .vf-edge-root {
   width: 100%;
   height: 100%;

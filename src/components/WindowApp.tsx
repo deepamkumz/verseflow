@@ -570,7 +570,7 @@ export const WindowApp: React.FC = () => {
                 </div>
               </div>
 
-              {/* Card 3: Lumn Edge Light */}
+              {/* Card 3: Ambient Edge Light */}
               <div className="vf-dash-card">
                 <div className="vf-dash-card-top">
                   <div className="vf-dash-icon">
@@ -933,7 +933,7 @@ export const WindowApp: React.FC = () => {
                 [
                   ['overlay', 'Overlay & Layering', Monitor],
                   ['widget', 'Player Widget', Disc3],
-                  ['edgelight', 'Edge Light (Lumn)', Sun],
+                  ['edgelight', 'Edge Light', Sun],
                   ['colors', 'Color Engine', Palette],
                   ['typography', 'Typography', Type],
                   ['diagnostics', 'Sync & Diagnostics', Activity]
@@ -1126,7 +1126,7 @@ export const WindowApp: React.FC = () => {
                 <div className="vf-setting-card">
                   <div className="vf-setting-title">
                     <Sun size={16} />
-                    <span>Ambient Screen Edge Lighting (Lumn)</span>
+                    <span>Ambient Screen Edge Lighting</span>
                   </div>
 
                   <label className="vf-switch-row">

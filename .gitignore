@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+dist-bridge/
+release/
+native/**/bin/
+native/**/obj/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,63 @@
+{
+  "name": "verseflow",
+  "version": "1.0.0",
+  "description": "Standalone Windows word-by-word synced lyrics overlay & style engine",
+  "main": "dist-electron/electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build:renderer": "node scripts/build-renderer.mjs",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build:bridge": "dotnet publish native/WindowsMediaBridge/WindowsMediaBridge.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:DebugType=none -p:DebugSymbols=false -o dist-bridge",
+    "build": "npm run build:renderer && npm run build:electron && npm run build:bridge",
+    "start": "node scripts/start-electron.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "pack": "npm run build && electron-builder --win --dir",
+    "dist": "npm run build && electron-builder --win",
+    "dist:portable": "npm run build && electron-builder --win portable"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "resedit": "^3.1.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "build": {
+    "appId": "com.verseflow.desktop",
+    "productName": "VerseFlow",
+    "afterPack": "scripts/after-pack.cjs",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "build/icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": "dist-bridge",
+        "to": "dist-bridge"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false,
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    },
+    "portable": {
+      "artifactName": "VerseFlow-Portable-${version}.exe"
+    }
+  }
+}

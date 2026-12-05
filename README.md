@@ -2,6 +2,10 @@
 
 A standalone Windows desktop app for real-time word-by-word synced lyrics overlays, music-reactive screen edge lighting, a movable desktop player widget, and an immersive full-screen mode.
 
+## Download (Windows 10 / 11)
+
+Download the latest **`VerseFlow-Portable-1.0.0.exe`** directly from the [Releases](https://github.com/deepamkumz/verseflow/releases/latest) page and run it — no installation or dependencies required.
+
 ---
 
 ## Features
